@@ -25,7 +25,7 @@ under the License.
 	<parent>
 		<groupId>org.apache.flink</groupId>
 		<artifactId>flink-examples</artifactId>
-		<version>1.17-SNAPSHOT</version>
+		<version>1.17-VRV</version>
 	</parent>
 
 	<artifactId>flink-examples-streaming_${scala.binary.version}</artifactId>
@@ -178,7 +178,7 @@ under the License.
 							<goal>test-jar</goal>
 						</goals>
 					</execution>
-					
+
 					<!-- Iteration -->
 					<execution>
 						<id>Iteration</id>
@@ -415,7 +415,7 @@ under the License.
 							</args>
 						</configuration>
 					</execution>
- 
+
 					<!-- Run scala compiler in the process-test-resources phase, so that dependencies on
 						 scala classes can be resolved later in the (Java) test-compile phase -->
 					<execution>
@@ -433,7 +433,7 @@ under the License.
 					</jvmArgs>
 				</configuration>
 			</plugin>
-			
+
 			<!-- Eclipse Integration -->
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>

@@ -147,6 +147,7 @@
   "cli": {
     "schematicCollections": [
       "@angular-eslint/schematics"
-    ]
+    ],
+    "analytics": "23e343e7-984c-4f96-8156-cdaa838b25a8"
   }
 }
